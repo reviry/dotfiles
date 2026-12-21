@@ -30,6 +30,7 @@ brew "source-highlight"
 brew "starship"
 brew "the_silver_searcher"
 brew "tailscale"
+brew "tfenv"
 brew "tmux"
 brew "universal-ctags/universal-ctags/universal-ctags", args: ["HEAD"]
 brew 'yarn', args: ["ignore-dependencies"]
